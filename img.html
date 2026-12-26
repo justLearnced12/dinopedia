@@ -1,0 +1,247 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Explore dinosaur species cards with images, diet, behavior, habitat, and key anatomical facts."
+    />
+    <title>Dinopedia | Species Gallery</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a href="context.html" class="brand">DINOPEDIA</a>
+      <nav class="main-nav">
+        <a href="context.html">Home</a>
+        <a href="img.html" class="active">Gallery</a>
+        <a href="htry.html">History</a>
+      </nav>
+      <form class="search-form" action="img.html" method="get">
+        <input
+          type="text"
+          name="q"
+          placeholder="Dinosaur.."
+          aria-label="Search dinosaurs"
+        />
+        <button type="submit">Search</button>
+      </form>
+    </header>
+
+    <section class="page-banner">
+      <div class="banner-content">
+        <p class="hero-kicker">Field Guide</p>
+        <h1>Species Gallery</h1>
+        <p>
+          Discover how iconic dinosaurs lived, hunted, fed, and interacted in
+          their prehistoric ecosystems.
+        </p>
+      </div>
+    </section>
+
+    <main class="container">
+      <section class="card-grid">
+        <figure class="dino-card">
+          <div class="card-image">
+            <img
+              src="images/trex.jpeg"
+              alt="Tyrannosaurus rex skeleton with its massive skull and sharp teeth"
+            />
+          </div>
+          <figcaption class="card-body">
+            <span class="badge carnivore">Carnivore</span>
+            <h2>Tyrannosaurus rex</h2>
+            <p class="latin-name">
+              “Tyrant Lizard King” &bull; Late Cretaceous
+            </p>
+            <p class="card-desc">
+              An apex predator equipped with bone-crushing jaws and sharp
+              forward-facing vision. It likely combined ambush hunting with
+              opportunistic scavenging across North American floodplains.
+            </p>
+            <ul class="card-stats">
+              <li>
+                <strong>Diet:</strong> Large herbivores (<em>Edmontosaurus</em>,
+                <em>Triceratops</em>)
+              </li>
+              <li>
+                <strong>Behavior:</strong> Solitary or small family groups;
+                territorial
+              </li>
+              <li>
+                <strong>Habitat:</strong> Subtropical forests and river valleys
+              </li>
+            </ul>
+          </figcaption>
+        </figure>
+
+        <figure class="dino-card">
+          <div class="card-image">
+            <img
+              src="images/triceratops.jpeg"
+              alt="Triceratops skeleton with its three horns and bony frill"
+            />
+          </div>
+          <figcaption class="card-body">
+            <span class="badge herbivore">Herbivore</span>
+            <h2>Triceratops</h2>
+            <p class="latin-name">“Three-Horned Face” &bull; Late Cretaceous</p>
+            <p class="card-desc">
+              Built like a living tank, <em>Triceratops</em> used its massive
+              frill and three facial horns both to defend against predators and
+              to lock horns with rivals during mating disputes.
+            </p>
+            <ul class="card-stats">
+              <li>
+                <strong>Diet:</strong> Tough ferns, palms, and low-lying shrubs
+              </li>
+              <li>
+                <strong>Behavior:</strong> Likely traveled in small social
+                groups
+              </li>
+              <li>
+                <strong>Habitat:</strong> Coastal plains and temperate woodlands
+              </li>
+            </ul>
+          </figcaption>
+        </figure>
+
+        <figure class="dino-card">
+          <div class="card-image">
+            <img
+              src="images/velociraptor.jpeg"
+              alt="Velociraptor skeleton with its curved claw and feathers"
+            />
+          </div>
+          <figcaption class="card-body">
+            <span class="badge carnivore">Carnivore</span>
+            <h2>Velociraptor</h2>
+            <p class="latin-name">“Swift Seizer” &bull; Late Cretaceous</p>
+            <p class="card-desc">
+              About the size of a large turkey and covered in feathers, this
+              agile dromaeosaur used its curved sickle-shaped toe claw to pin
+              down struggling prey with precision.
+            </p>
+            <ul class="card-stats">
+              <li>
+                <strong>Diet:</strong> Small reptiles, mammals, and young
+                dinosaurs
+              </li>
+              <li>
+                <strong>Behavior:</strong> Fast, alert, and primarily
+                ground-dwelling
+              </li>
+              <li>
+                <strong>Habitat:</strong> Semi-arid deserts and sand dune
+                scrublands
+              </li>
+            </ul>
+          </figcaption>
+        </figure>
+
+        <figure class="dino-card">
+          <div class="card-image">
+            <img
+              src="images/brachiosaurus.jpeg"
+              alt="Brachiosaurus skeleton reaching high tree canopies"
+            />
+          </div>
+          <figcaption class="card-body">
+            <span class="badge herbivore">Herbivore</span>
+            <h2>Brachiosaurus</h2>
+            <p class="latin-name">“Arm Lizard” &bull; Late Jurassic</p>
+            <p class="card-desc">
+              With front legs longer than its hind legs, its body sloped upward
+              like a giraffe, letting it graze high tree canopies untouched by
+              smaller ground herbivores.
+            </p>
+            <ul class="card-stats">
+              <li>
+                <strong>Diet:</strong> Conifer needles, gingko leaves, and
+                treetop ferns
+              </li>
+              <li>
+                <strong>Behavior:</strong> Peaceful herd wanderer; swallowed
+                stones to grind food
+              </li>
+              <li>
+                <strong>Habitat:</strong> Lush savanna-like river plains and
+                open forests
+              </li>
+            </ul>
+          </figcaption>
+        </figure>
+
+        <figure class="dino-card">
+          <div class="card-image">
+            <img
+              src="images/stegosaurus.jpeg"
+              alt="Stegosaurus skeleton displaying its dorsal plates and tail spikes"
+            />
+          </div>
+          <figcaption class="card-body">
+            <span class="badge herbivore">Herbivore</span>
+            <h2>Stegosaurus</h2>
+            <p class="latin-name">“Roofed Lizard” &bull; Late Jurassic</p>
+            <p class="card-desc">
+              Famous for the double row of bony plates along its back—used for
+              display and temperature regulation—and its four-spiked tail weapon
+              known as a thagomizer.
+            </p>
+            <ul class="card-stats">
+              <li>
+                <strong>Diet:</strong> Mosses, horsetails, cycads, and low ferns
+              </li>
+              <li>
+                <strong>Behavior:</strong> Slow-moving browser; defensive tail
+                swinger
+              </li>
+              <li>
+                <strong>Habitat:</strong> Semiarid woodlands and fern prairies
+              </li>
+            </ul>
+          </figcaption>
+        </figure>
+
+        <figure class="dino-card">
+          <div class="card-image">
+            <img
+              src="images/ankylosaurus.jpeg"
+              alt="Armored Ankylosaurus skeleton with its bony tail club"
+            />
+          </div>
+          <figcaption class="card-body">
+            <span class="badge herbivore">Herbivore</span>
+            <h2>Ankylosaurus</h2>
+            <p class="latin-name">“Fused Lizard” &bull; Late Cretaceous</p>
+            <p class="card-desc">
+              Protected by heavy bony armor plates fused into its skin—even
+              across its eyelids—it swung a dense, hammer-like tail club capable
+              of shattering an attacker’s leg bones.
+            </p>
+            <ul class="card-stats">
+              <li>
+                <strong>Diet:</strong> Fibrous ground plants, ferns, and low
+                shrubs
+              </li>
+              <li>
+                <strong>Behavior:</strong> Mostly solitary, sturdy, and calm
+                until threatened
+              </li>
+              <li>
+                <strong>Habitat:</strong> Humid subtropical coastal plains
+              </li>
+            </ul>
+          </figcaption>
+        </figure>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>
+        &copy; 2026 Dinopedia &mdash; Pure HTML &amp; CSS Educational Archive
+      </p>
+    </footer>
+  </body>
+</html>
